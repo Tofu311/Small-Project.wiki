@@ -1,6 +1,6 @@
 ## Login
 A user can log in on the main login page at index.html by entering their username and password in the corresponding boxes, and clicking the "Log in" button. \
-Upon clicking this button, the doLogin() JavaScript function is ran, which gets the username and password values by ID and sends these to the Login API on the backend. \
+Upon clicking this button, the `doLogin()` JavaScript function is ran, which gets the username and password values by ID and sends these to the Login API on the backend. \
 If the API returns no account, the user's login does not exist, so they are told such and are not redirected. \
 If the API returns a valid account, the user's login is saved in cookies (valid for 20 minutes) and they are brought to the contacts page at contacts.html. \
 ###### HTML, basic CSS, and JavaScript developed by: Max Malik
@@ -8,11 +8,11 @@ If the API returns a valid account, the user's login is saved in cookies (valid 
 
 ## Signup
 A user can sign up on the signup page at signup.html by entering their first name, last name, and their desired username and password in the corresponding boxes, and clicking the "Sign up" button. \
-Upon clicking this button, the doSignup() JavaScript function is ran. \
+Upon clicking this button, the `doSignup()` JavaScript function is ran. \
 This function first checks if the user has left one of the required fields blank. If so, they are prompted to complete the form and the function is exited. \
 If everything looks good, the information is sent to the RegisterUser API on the backend. \
 If the API response says the username is taken, the user is told to try a different username. \
-If the username is not taken, an account is created for them in the MySQL database and the doLogin() function is called (see Login above). It will log them in with the username and password their account was just created with.
+If the username is not taken, an account is created for them in the MySQL database and the `doLogin()` function is called (see Login above). It will log them in with the username and password their account was just created with.
 ###### HTML, basic CSS, and JavaScript developed by: Max Malik
 ###### Advanced CSS developed by: TBD
 
