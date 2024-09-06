@@ -1,5 +1,3 @@
-# Frontend Documentation
-
 ## Login
 A user can log in on the main login page at index.html by entering their username and password in the corresponding boxes, and clicking the "Log in" button. \
 Upon clicking this button, the doLogin() JavaScript function is ran, which gets the username and password values by ID and sends these to the Login API on the backend. \
