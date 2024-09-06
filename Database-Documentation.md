@@ -7,3 +7,5 @@ The users table keeps track of all the information about our site's users. The t
 # Contacts Table
 
 The contacts table keeps track of all the contacts that are stored on our site. The table contains a contact's first and last name, email address, phone number, and the user ID to which the contact is registered.
+
+###### Database created and maintained by: Tho Pham
