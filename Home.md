@@ -7,5 +7,6 @@ Links:
     * [Contacts Page](https://github.com/Tofu311/Small-Project/wiki/Frontend-Documentation-%E2%80%90-Contacts-Page)
 * Database Documentation
     * [Users Table](https://github.com/Tofu311/Small-Project/wiki/Database-Documentation#users-table)
+    * [Contacts Table](https://github.com/Tofu311/Small-Project/wiki/Database-Documentation#contacts-table)
 
 
