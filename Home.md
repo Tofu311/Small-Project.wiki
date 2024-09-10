@@ -6,5 +6,5 @@ Links:
     * [Login & Signup](https://github.com/Tofu311/Small-Project/wiki/Frontend-Documentation-%E2%80%90-Login-&-Signup)
     * [Contacts Page](https://github.com/Tofu311/Small-Project/wiki/Frontend-Documentation-%E2%80%90-Contacts-Page)
 * [Database Documentation](https://github.com/Tofu311/Small-Project/wiki/Database-Documentation)
-    * [Users Table](
+
 
