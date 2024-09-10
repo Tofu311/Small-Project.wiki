@@ -12,3 +12,6 @@ Each contact is added to the table by appending the following HTML to the table 
 where `<tr>` represents a row in the table and `<td>` represents a data cell.
 ###### HTML, basic CSS, and JavaScript developed by: Max Malik & Tho Pham
 ###### Advanced CSS developed by: TBD
+
+## Deleting Contacts
+Deleting contacts is done via one of two action buttons in a contact row. The action buttons are dynamically generated upon the calling of `loadAllContacts()`. During this, JavaScript event listeners are added to each delete button based on their class. The event listener waits for a click of the button, and upon that click gathers the corresponding row that the button belongs to and all of the contact information in that row (Name, Phone, Email Address). TODO
