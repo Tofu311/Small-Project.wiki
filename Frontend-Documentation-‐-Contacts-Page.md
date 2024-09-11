@@ -13,6 +13,13 @@ where `<tr>` represents a row in the table and `<td>` represents a data cell.
 ###### HTML, basic CSS, and JavaScript developed by: Max Malik & Tho Pham
 ###### Advanced CSS developed by: TBD
 
+## Add Contact
+A user can add a contact by pressing the "Add Contact" button. This button brings up a popup that allows the user to fill in the information required to create a contact. Upon clicking submit, the request with this information is sent to the AddContact API on the backend. \
+If the contact is added successfully, it is instantly added to the table. \
+If there is an error such as an invalid email, that message is sent to the user in the popup. The popup is accomplished through the `<dialog>` HTML element, and is opened and closed via the built-in JavaScript functions `openModel()` and `close()`.
+###### HTML, basic CSS, and JavaScript developed by: Max Malik
+###### Advanced CSS developed by: TBD
+
 ## Deleting Contacts
 Deleting contacts is done via one of the two action buttons in a contact row. The action buttons are dynamically generated upon the calling of `loadAllContacts()`. During this, JavaScript event listeners are added to each delete button based on their class. The event listener waits for a click of the button, and upon that click gathers the corresponding row that the button belongs to and all of the contact information in that row (Name, Phone, Email Address). After gathering the contact information to be deleted, a `window.confirm()` is called to ask if the user is sure they want to delete the contact. If the user confirms that they want to delete the contact, the contact information is then passed to `doDeleteContact()` which calls the the `DeleteContact.php` endpoint
 ###### HTML, basic CSS, and JavaScript developed by: Max Malik & Tho Pham
