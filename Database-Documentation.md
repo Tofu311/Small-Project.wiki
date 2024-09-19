@@ -6,6 +6,5 @@ The users table keeps track of all the information about our site's users. The t
 
 # Contacts Table
 
-The contacts table keeps track of all the contacts that are stored on our site. The table contains a contact's first and last name, email address, phone number, and the user ID to which the contact is registered.
-
+The contacts table keeps track of all the contacts that are stored on our site. The table contains a contact's unique ID, first name, last name, phone, email address, and the userID of which the contact is registered to. The most important fields in this table for the communication between the frontend and backend are the ID and the userID. A contact's ID is used for passing contact information to the following API endpoints `DeleteContact.php`, `SearchContact.php`, and `UpdateContact.php`. The userID is essential to ensure that a logged in user only sees the contacts that have been made and registered to their account.
 ###### Database created and maintained by: Tho Pham
