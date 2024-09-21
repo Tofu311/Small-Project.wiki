@@ -6,7 +6,7 @@ Links:
     * [Login & Signup](https://github.com/Tofu311/Small-Project/wiki/Frontend-Documentation-%E2%80%90-Login-&-Signup)
     * [Contacts Page](https://github.com/Tofu311/Small-Project/wiki/Frontend-Documentation-%E2%80%90-Contacts-Page)
 * API Documentation
-    * https://app.swaggerhub.com/apis/fernandoailon26/ContactsApp/1.0.0#/Add%20Contact/addContact
+    * [SwaggerHub](https://app.swaggerhub.com/apis/fernandoailon26/ContactsApp/1.0.0#/)
 * Database Documentation
     * [Users Table](https://github.com/Tofu311/Small-Project/wiki/Database-Documentation#users-table)
     * [Contacts Table](https://github.com/Tofu311/Small-Project/wiki/Database-Documentation#contacts-table)
