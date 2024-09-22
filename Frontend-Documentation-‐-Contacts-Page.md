@@ -27,3 +27,10 @@ Editing contacts is done via one of the two action buttons in a contact row. The
 ## Delete Contacts
 Deleting contacts is done via one of the two action buttons in a contact row. The action buttons are dynamically generated upon the calling of `loadAllContacts()`. During this, JavaScript event listeners are added to each delete button based on their class. The event listener waits for a click of the button, and upon that click gathers the corresponding row that the button belongs to and also the contactID. The contactID is used to gather contact information. After gathering the contact information to be deleted, a `window.confirm()` is called to ask if the user is sure they want to delete the contact. If the user confirms that they want to delete the contact, the contact information is then passed to `doDeleteContact()` takes in the contactID and row of the contact the end user wishes to delete and then calls the the `DeleteContact.php` endpoint
 ###### HTML, basic CSS, and JavaScript developed by: Max Malik & Tho Pham
+
+## Search Contacts
+A user can search for a contact using the search bar. A user can type in the search criteria then click search, and all contacts where at least one of its values partially matches will be populated into the table. \
+To accomplish this, a request with First Name, Last Name, Phone, and Email all being the search criteria is sent to the SearchContact API on the backend. The contacts it returns override the current table on the UI. \
+In addition, a tab above the table informs the user what search criteria the table is currently displaying. Pressing the X on this tab will remove the search criteria, reset the table, and hide the tab. 
+###### HTML and CSS developed by: Max Malik & Tho Pham
+###### JavaScript developed by: Max Malik
